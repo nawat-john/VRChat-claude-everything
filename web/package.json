@@ -1,0 +1,1 @@
+{"name":"vrm-mocap","private":true,"type":"module","scripts":{"start":"node serve.js","test":"node solver.test.js"},"dependencies":{"@mediapipe/tasks-vision":"^1.4.0","@pixiv/three-vrm":"^3.6.1","three":"^0.187.0"},"devDependencies":{"puppeteer-core":"^26.1.0"}}

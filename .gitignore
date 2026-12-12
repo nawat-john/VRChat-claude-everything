@@ -1,0 +1,33 @@
+# Official and reference art (©Alliance Arts Inc., character design by odyk): never commit
+/character-sheet.png
+/breakdown.png
+/nun_accessories.png
+
+# The publisher's fan guidelines forbid distributing 3D model data of the characters, costumes and hair included.
+# Model files are ignored, and so are the scripts that hold the character's geometry and paint: running them rebuilds the whole model.
+*.vrm
+*.fbx
+*.blend
+*.blend1
+*.glb
+*.vrca
+*.unitypackage
+/scripts/p1_model.py
+/scripts/p2_paint.py
+/scripts/p3_rig.py
+/scripts/p4_veil.py
+
+# All working files: renders, textures, Unity project, SDK, exports, logs
+/work/
+
+# Images only where they are meant to be
+*.png
+*.jpg
+*.webp
+!/docs/images/*.png
+
+node_modules/
+# MediaPipe models, download links in README.md
+/web/models/
+__pycache__/
+.claude/settings.local.json
